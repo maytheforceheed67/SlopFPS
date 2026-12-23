@@ -1,0 +1,8 @@
+{
+  "name": "sore-loser-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sore Loser: 1v1 card shooter. Serves the game and connects two players.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

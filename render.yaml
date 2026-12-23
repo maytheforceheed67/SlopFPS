@@ -1,0 +1,11 @@
+# Tells Render how to run the game. Every push to main updates the live server.
+services:
+  - type: web
+    name: sore-loser
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: commit
